@@ -1,0 +1,16 @@
+services:
+  marco-spider-gateway:
+    image: marco-spider-gateway:latest
+    container_name: marco-spider-gateway
+    restart: unless-stopped
+    # host 模式：UDP 41978 局域网发现是广播探测，端口映射只转发单播；host 模式下客户端可自动发现。
+    network_mode: host
+    environment:
+      MARCO_GATEWAY_HOST: "0.0.0.0"
+      MARCO_GATEWAY_PORT: "9981"
+      MARCO_GATEWAY_NAME: "飞牛蜘蛛网关"
+      # 启动前替换成你自己生成的随机 token：openssl rand -hex 24
+      MARCO_GATEWAY_TOKEN: "a07aad5e95e292fe4bc3186550bff3a62c6c654b043cfd8c"
+      MARCO_GATEWAY_ROUTES: "/config/routes.json"
+    volumes:
+      - /vol1/1000/docker/marco-spider-gateway/routes.json:/config/routes.json:ro

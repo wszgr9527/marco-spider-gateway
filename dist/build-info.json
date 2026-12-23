@@ -1,0 +1,18 @@
+[
+  {
+    "arch": "amd64",
+    "tag": "marco-spider-gateway:latest",
+    "file": "marco-spider-gateway-amd64.tar",
+    "size": 51333120,
+    "image_id": "sha256:b373e9903906ad8bbfd245e8d1b3b7afefda4f334403cde6aafe9ae84efca070",
+    "base": "python:3.12-alpine (linux/amd64, via dockerproxy.net)"
+  },
+  {
+    "arch": "arm64",
+    "tag": "marco-spider-gateway:latest-arm64",
+    "file": "marco-spider-gateway-arm64.tar",
+    "size": 55603200,
+    "image_id": "sha256:c9fdddd215f97be0287c84f2fdf69a598989eefae2a202e72b3c03f7ae9c9e19",
+    "base": "python:3.12-alpine (linux/arm64, via dockerproxy.net)"
+  }
+]
